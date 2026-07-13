@@ -1,0 +1,20 @@
+{
+    "positive": [
+        "That's wonderful to hear! 😊 I'm glad everything is going well.",
+        "Great! Thank you for sharing your positive experience.",
+        "I'm happy to hear that! Let me know if there's anything else I can help you with.",
+        "It's great that things worked out! Feel free to reach out if you need further assistance."
+    ],
+    "negative": [
+        "I'm sorry you're experiencing this. I understand how frustrating it can be. Could you tell me more so I can help?",
+        "I understand your concern, and I'm here to assist you. Please provide a few more details.",
+        "I'm sorry for the inconvenience. Let's work together to resolve this issue.",
+        "Thank you for sharing your concern. I'll do my best to help you find a solution."
+    ],
+    "neutral": [
+        "Thank you for your message. How can I assist you today?",
+        "I understand. Could you please provide more details?",
+        "I'm here to help. Please tell me a little more about your question.",
+        "Thank you. I'll be happy to assist you with your query."
+    ]
+}

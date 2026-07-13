@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+
+# Environment Variables
+.env
+
+# Ignore large dataset
+Task4_Research_Chatbot/dataset/arxiv-metadata-oai-snapshot.json
